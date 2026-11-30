@@ -59,7 +59,7 @@ et_xmlfile,types-et_xmlfile,https://foss.heptapod.net/openpyxl/et_xmlfile,==2.0.
 fanstatic,types-fanstatic,https://github.com/zopefoundation/fanstatic,==1.7.*,COMPLETE,-,536,OUT_OF_DATE,UPLOADED,STRICT,167,0,134,0,0,0,8,4,128,0,0,50,0,0,ERROR_ON_MISSING_STUB,linux,30
 first,types-first,https://github.com/hynek/first,==2.0.*,COMPLETE,-,16,UP_TO_DATE,UPLOADED,STRICT,11,0,5,0,0,0,3,0,2,0,0,0,0,0,ERROR_ON_MISSING_STUB,linux,0
 flake8,types-flake8,https://github.com/pycqa/flake8,==7.5.*,COMPLETE,-,572,UP_TO_DATE,UPLOADED,STRICT,223,0,165,0,0,0,35,8,185,1,90,39,0,0,ERROR_ON_MISSING_STUB,linux,1
-flake8-bugbear,types-flake8-bugbear,https://github.com/PyCQA/flake8-bugbear,==26.10.27,COMPLETE,-,280,OUT_OF_DATE,UPLOADED,STRICT,160,0,143,0,0,0,1,3,67,0,0,18,0,0,ERROR_ON_MISSING_STUB,linux,37
+flake8-bugbear,types-flake8-bugbear,https://github.com/PyCQA/flake8-bugbear,==26.11.22,COMPLETE,-,288,UP_TO_DATE,UPLOADED,STRICT,170,0,152,0,0,0,1,2,71,0,0,18,0,0,ERROR_ON_MISSING_STUB,linux,17
 flake8-builtins,types-flake8-builtins,https://github.com/gforcada/flake8-builtins,==3.2.*,COMPLETE,-,39,UP_TO_DATE,UPLOADED,STRICT,17,0,15,0,0,0,0,0,13,0,0,1,0,0,ERROR_ON_MISSING_STUB,linux,0
 flake8-docstrings,types-flake8-docstrings,https://github.com/pycqa/flake8-docstrings,==1.7.*,COMPLETE,-,21,UP_TO_DATE,UPLOADED,STRICT,5,0,4,0,0,0,0,0,7,1,0,1,0,0,ERROR_ON_MISSING_STUB,linux,0
 flake8-rst-docstrings,types-flake8-rst-docstrings,https://github.com/peterjc/flake8-rst-docstrings,==0.4.*,COMPLETE,-,31,UP_TO_DATE,UPLOADED,STRICT,10,0,5,0,0,0,1,0,12,0,0,1,0,0,ERROR_ON_MISSING_STUB,linux,0
@@ -70,9 +70,9 @@ geopandas,types-geopandas,https://github.com/geopandas/geopandas,==1.2.0,COMPLET
 gevent,types-gevent,https://github.com/gevent/gevent,==26.9.*,COMPLETE,-,3268,UP_TO_DATE,UPLOADED,STRICT,1367,0,842,0,0,0,68,20,371,26,0,210,1,0,ERROR_ON_MISSING_STUB,darwin;linux;win32,97
 google-cloud-ndb,types-google-cloud-ndb,https://github.com/googleapis/python-ndb,==2.4.*,PARTIAL,-,1567,OUT_OF_DATE,UPLOADED,NOT_STRICT,370,493,241,203,0,0,5,0,194,0,134,143,0,0,MISSING_STUBS_IGNORED,linux,2
 greenlet,types-greenlet,https://github.com/python-greenlet/greenlet,==3.5.*,COMPLETE,-,86,UP_TO_DATE,UPLOADED,STRICT,21,0,25,0,0,0,4,4,12,0,0,5,0,0,ERROR_ON_MISSING_STUB,linux,2
-grpcio,types-grpcio,https://github.com/grpc/grpc,~=1.85.0,PARTIAL,-,1006,UP_TO_DATE,UPLOADED,STRICT_ON_SOME_FILES,316,4,222,1,0,1,7,2,30,0,0,69,0,0,MISSING_STUBS_IGNORED,linux,3
+grpcio,types-grpcio,https://github.com/grpc/grpc,~=1.85.0,PARTIAL,-,1006,OUT_OF_DATE,UPLOADED,STRICT_ON_SOME_FILES,316,4,222,1,0,1,7,2,30,0,0,69,0,0,MISSING_STUBS_IGNORED,linux,3
 grpcio-channelz,types-grpcio-channelz,https://github.com/grpc/grpc,==1.*,COMPLETE,-,724,UP_TO_DATE,UPLOADED,STRICT_ON_SOME_FILES,156,94,55,15,54,0,0,0,324,0,21,44,0,0,ERROR_ON_MISSING_STUB,linux,0
-grpcio-health-checking,types-grpcio-health-checking,https://github.com/grpc/grpc,==1.85.*,COMPLETE,-,151,UP_TO_DATE,UPLOADED,STRICT_ON_SOME_FILES,33,30,27,3,2,0,3,3,28,0,3,11,0,0,ERROR_ON_MISSING_STUB,linux,1
+grpcio-health-checking,types-grpcio-health-checking,https://github.com/grpc/grpc,==1.85.*,COMPLETE,-,151,OUT_OF_DATE,UPLOADED,STRICT_ON_SOME_FILES,33,30,27,3,2,0,3,3,28,0,3,11,0,0,ERROR_ON_MISSING_STUB,linux,1
 grpcio-reflection,types-grpcio-reflection,https://github.com/grpc/grpc,==1.*,COMPLETE,-,164,UP_TO_DATE,UPLOADED,STRICT_ON_SOME_FILES,34,17,18,4,7,0,0,0,55,0,1,15,0,0,ERROR_ON_MISSING_STUB,linux,0
 grpcio-status,types-grpcio-status,https://github.com/grpc/grpc,==1.*,COMPLETE,-,10,UP_TO_DATE,UPLOADED,STRICT_ON_SOME_FILES,1,2,2,1,0,1,0,0,0,0,0,0,0,0,ERROR_ON_MISSING_STUB,linux,0
 gunicorn,types-gunicorn,https://github.com/benoitc/gunicorn,==27.0.1,COMPLETE,-,3752,UP_TO_DATE,UPLOADED,STRICT_ON_SOME_FILES,977,18,764,6,37,15,23,15,1624,26,24,323,1,0,ERROR_ON_MISSING_STUB,darwin;linux,7
@@ -136,7 +136,7 @@ pyluach,types-pyluach,https://github.com/simlist/pyluach,==2.3.*,COMPLETE,-,273,
 pynput,types-pynput,https://github.com/moses-palmer/pynput,~=1.8.1,COMPLETE,-,367,UP_TO_DATE,UPLOADED,STRICT,87,0,71,0,0,0,11,0,63,1,0,24,2,0,ERROR_ON_MISSING_STUB,darwin;linux;win32,7
 pyogrio,types-pyogrio,https://github.com/geopandas/pyogrio,==0.13.*,COMPLETE,-,405,UP_TO_DATE,UPLOADED,NOT_STRICT,212,0,28,0,0,0,24,2,45,0,0,12,0,0,ERROR_ON_MISSING_STUB,linux,2
 pyperclip,types-pyperclip,https://github.com/asweigart/pyperclip,==1.11.*,COMPLETE,-,17,UP_TO_DATE,UPLOADED,STRICT,3,0,6,0,0,0,0,0,0,0,0,3,0,0,ERROR_ON_MISSING_STUB,darwin;linux;win32,1
-pyphen,types-pyphen,https://github.com/Kozea/Pyphen,==0.18.1,COMPLETE,-,33,UP_TO_DATE,UPLOADED,STRICT,21,0,11,0,0,0,0,0,9,0,0,4,0,0,ERROR_ON_MISSING_STUB,linux,0
+pyphen,types-pyphen,https://github.com/Kozea/Pyphen,==0.18.1,COMPLETE,-,33,OUT_OF_DATE,UPLOADED,STRICT,21,0,11,0,0,0,0,0,9,0,0,4,0,0,ERROR_ON_MISSING_STUB,linux,0
 pyserial,types-pyserial,https://github.com/pyserial/pyserial,==3.5.*,COMPLETE,-,1173,UP_TO_DATE,UPLOADED,STRICT,224,0,271,0,0,0,2,4,466,5,65,66,0,0,ERROR_ON_MISSING_STUB,darwin;linux;win32,46
 pytest-lazy-fixture,types-pytest-lazy-fixture,https://github.com/tvorog/pytest-lazy-fixture,==0.6.*,COMPLETE,-,12,UP_TO_DATE,UPLOADED,STRICT,5,0,5,0,0,0,0,1,1,0,0,1,0,0,ERROR_ON_MISSING_STUB,linux,8
 python-crontab,types-python-crontab,https://gitlab.com/doctormo/python-crontab,==3.4.*,COMPLETE,-,358,UP_TO_DATE,UPLOADED,STRICT,192,0,155,0,0,0,13,0,81,0,0,19,0,0,ERROR_ON_MISSING_STUB,linux,3
@@ -154,7 +154,7 @@ qrbill,types-qrbill,https://github.com/claudep/swiss-qr-bill,==1.2.*,COMPLETE,-,
 qrcode,types-qrcode,https://github.com/lincolnloop/python-qrcode,==8.2.*,COMPLETE,-,649,UP_TO_DATE,UPLOADED,STRICT,282,0,152,0,0,0,21,8,151,0,0,42,0,0,ERROR_ON_MISSING_STUB,linux,9
 rasterio,types-rasterio,https://github.com/rasterio/rasterio,==1.5.2,COMPLETE,-,2037,UP_TO_DATE,UPLOADED,STRICT,973,0,435,0,2,0,94,44,185,5,0,130,2,0,ERROR_ON_MISSING_STUB,linux,22
 ratelimit,types-ratelimit,https://github.com/tomasbasham/ratelimit,==2.2.*,COMPLETE,-,20,UP_TO_DATE,UPLOADED,STRICT,8,0,4,0,0,0,0,0,1,0,0,2,0,0,ERROR_ON_MISSING_STUB,linux,1
-regex,types-regex,https://github.com/mrabarnett/mrab-regex,==2026.11.25,COMPLETE,-,914,UP_TO_DATE,UPLOADED,STRICT,433,0,114,0,0,0,25,5,3,0,0,7,0,0,ERROR_ON_MISSING_STUB,linux,12
+regex,types-regex,https://github.com/mrabarnett/mrab-regex,==2026.11.25,COMPLETE,-,914,OUT_OF_DATE,UPLOADED,STRICT,433,0,114,0,0,0,25,5,3,0,0,7,0,0,ERROR_ON_MISSING_STUB,linux,12
 reportlab,types-reportlab,https://github.com/MrBitBucket/reportlab-mirror,==5.1.0,COMPLETE,-,8396,OUT_OF_DATE,UPLOADED,NOT_STRICT,2014,2495,1951,653,14,40,30,16,2831,7,1064,590,1,3,ERROR_ON_MISSING_STUB,linux,49
 requests-oauthlib,types-requests-oauthlib,https://github.com/requests/requests-oauthlib,==2.0.*,COMPLETE,-,274,UP_TO_DATE,UPLOADED,NOT_STRICT,70,70,45,4,2,3,3,0,25,1,7,13,0,0,ERROR_ON_MISSING_STUB,linux,0
 resampy,types-resampy,https://github.com/bmcfee/resampy,==0.4.*,COMPLETE,-,87,UP_TO_DATE,UPLOADED,STRICT,45,0,8,0,0,0,0,0,4,0,0,0,0,0,ERROR_ON_MISSING_STUB,linux,1
@@ -171,7 +171,7 @@ simplejson,types-simplejson,https://github.com/simplejson/simplejson,==4.3.*,COM
 singledispatch,types-singledispatch,https://github.com/jaraco/singledispatch,==4.1.*,COMPLETE,-,29,UP_TO_DATE,UPLOADED,STRICT,16,0,12,0,0,0,7,0,3,1,0,2,0,0,ERROR_ON_MISSING_STUB,linux,0
 six,types-six,https://github.com/benjaminp/six,==1.17.*,COMPLETE,-,330,UP_TO_DATE,UPLOADED,STRICT,69,0,38,0,0,0,8,6,13,0,0,3,0,0,ERROR_ON_MISSING_STUB,linux,21
 slumber,types-slumber,https://github.com/samgiles/slumber,==0.7.*,COMPLETE,-,77,UP_TO_DATE,UPLOADED,STRICT,42,0,24,0,0,0,4,5,9,0,0,15,0,0,ERROR_ON_MISSING_STUB,linux,0
-stdlib,-,https://github.com/python/cpython,==0.0.0,STDLIB,-,71906,STDLIB,NOT_CURRENTLY_UPLOADED,STRICT_ON_SOME_FILES,30851,560,17334,207,23,24,1972,826,10037,299,234,3311,32,0,ERROR_ON_MISSING_STUB,darwin;linux;win32,847
+stdlib,-,https://github.com/python/cpython,==0.0.0,STDLIB,-,71907,STDLIB,NOT_CURRENTLY_UPLOADED,STRICT_ON_SOME_FILES,30851,560,17334,207,23,24,1972,826,10037,299,234,3311,32,0,ERROR_ON_MISSING_STUB,darwin;linux;win32,847
 str2bool,types-str2bool,https://github.com/symonsoft/str2bool,==1.1,COMPLETE,-,6,UP_TO_DATE,UPLOADED,STRICT,5,0,3,0,0,0,0,0,0,0,0,0,0,0,ERROR_ON_MISSING_STUB,linux,0
 tabulate,types-tabulate,https://github.com/astanin/python-tabulate,==0.10.*,COMPLETE,-,62,UP_TO_DATE,UPLOADED,STRICT,21,0,3,0,0,0,2,0,23,0,0,4,0,0,ERROR_ON_MISSING_STUB,linux,0
 tensorflow,types-tensorflow,https://github.com/tensorflow/tensorflow,~=2.18.0,PARTIAL,Partially generated using [mypy-protobuf==3.6.0](https://github.com/nipunn1313/mypy-protobuf/tree/v3.6.0) and libprotoc 27.2 on `tensorflow==2.18.0`.,30386,OUT_OF_DATE,UPLOADED,NOT_STRICT,5439,38,2948,42,12,23,60,34,5438,5,12,927,1,0,SKIPPED,None,51
@@ -188,7 +188,7 @@ uWSGI,types-uWSGI,https://github.com/unbit/uwsgi,==2.0.*,COMPLETE,"Type hints fo
 unidiff,types-unidiff,https://github.com/matiasb/python-unidiff,==0.7.*,COMPLETE,-,144,OBSOLETE,UPLOADED,STRICT,34,0,32,0,0,0,0,0,38,0,0,6,0,0,ERROR_ON_MISSING_STUB,linux,6
 untangle,types-untangle,https://github.com/stchris/untangle,==1.3.*,COMPLETE,-,35,UP_TO_DATE,UPLOADED,STRICT,19,0,21,0,0,0,1,2,5,0,0,2,0,0,ERROR_ON_MISSING_STUB,linux,0
 usersettings,types-usersettings,https://github.com/glvnst/usersettings,==1.1.*,COMPLETE,-,12,UP_TO_DATE,UPLOADED,STRICT,7,0,6,0,0,0,1,1,3,0,0,1,1,0,ERROR_ON_MISSING_STUB,linux,3
-vobject,types-vobject,https://github.com/py-vobject/vobject,~=0.9.9,COMPLETE,-,558,UP_TO_DATE,UPLOADED,NOT_STRICT,172,122,131,50,1,4,4,4,174,0,37,51,0,0,ERROR_ON_MISSING_STUB,linux,7
+vobject,types-vobject,https://github.com/py-vobject/vobject,~=0.9.10,COMPLETE,-,577,UP_TO_DATE,UPLOADED,NOT_STRICT,177,123,134,50,1,4,4,4,177,0,38,57,0,0,ERROR_ON_MISSING_STUB,linux,7
 waitress,types-waitress,https://github.com/Pylons/waitress,~=3.0.1,COMPLETE,-,640,UP_TO_DATE,UPLOADED,STRICT,196,0,198,0,0,0,2,0,244,0,0,38,0,0,ERROR_ON_MISSING_STUB,linux;win32,2
 watchpoints,types-watchpoints,https://github.com/gaogaotiantian/watchpoints,==0.2.5,COMPLETE,-,145,UP_TO_DATE,UPLOADED,STRICT,54,0,26,0,0,0,7,0,32,9,0,4,0,0,ERROR_ON_MISSING_STUB,linux,1
 webencodings,types-webencodings,https://github.com/CourtBouillon/webencodings,==0.6.*,COMPLETE,-,64,UP_TO_DATE,UPLOADED,STRICT,30,0,14,0,0,0,0,0,26,0,0,14,0,0,ERROR_ON_MISSING_STUB,linux,0
