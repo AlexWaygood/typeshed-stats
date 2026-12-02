@@ -1110,7 +1110,7 @@ The latest version of `types-WTForms` aims to provide accurate annotations for `
 
 ### Number of lines
 
-1,698 (excluding blank lines)
+1,699 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -1145,7 +1145,7 @@ All files in this stubs package are tested with the stricter pyright settings in
     - Explicit `Any` returns: 17
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
-    - Annotated variables: 167
+    - Annotated variables: 168
     - Explicit `Any` variables: 35
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
@@ -3184,9 +3184,9 @@ The latest version of `types-docutils` aims to provide accurate annotations for 
 
 5,691 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *out of date*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
 
 ### Upload status: *uploaded*
 
@@ -5439,7 +5439,7 @@ The latest version of `types-kafka-python` aims to provide accurate annotations 
 
 ### Number of lines
 
-12,071 (excluding blank lines)
+12,082 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -5455,7 +5455,7 @@ Objects missing from the stub cause stubtest to emit an error in typeshed's CI.
 
 In CI, stubtest is run on `linux` only.
 
-Typeshed currently has 21 unique allowlist entries for `kafka-python` when running stubtest in CI.
+Typeshed currently has 13 unique allowlist entries for `kafka-python` when running stubtest in CI.
 
 ### Pyright settings in CI: *not strict*
 
@@ -5464,21 +5464,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `kafka-python`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 2,563
+    - Annotated parameters: 2,560
     - Unannotated parameters: 1,888
     - Explicit `Any` parameters: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 6
 - Returns:
     - Annotated returns: 1,933
-    - Unannotated returns: 822
+    - Unannotated returns: 819
     - Explicit `Any` returns: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 303
 - Variables:
-    - Annotated variables: 3,754
+    - Annotated variables: 3,763
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 665
 - Class definitions:
-    - Total class definitions: 1,044
+    - Total class definitions: 1,045
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 1
 
@@ -9461,15 +9461,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-regex` aims to provide accurate annotations for `regex==2026.11.25`.
+The latest version of `types-regex` aims to provide accurate annotations for `regex==2026.11.30`.
 
 ### Number of lines
 
 914 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -10441,7 +10441,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Number of lines
 
-71,907 (excluding blank lines)
+71,984 (excluding blank lines)
 
 ### Package status: *stdlib*
 
@@ -10466,15 +10466,15 @@ Some files in this stubs package are tested with the stricter pyright settings i
 ### Statistics on the annotations in typeshed's stubs for the stdlib
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 30,851
+    - Annotated parameters: 30,896
     - Unannotated parameters: 560
     - Explicit `Any` parameters: 1,972
-    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 23
+    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 22
 - Returns:
-    - Annotated returns: 17,334
+    - Annotated returns: 17,353
     - Unannotated returns: 207
     - Explicit `Any` returns: 826
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 24
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 23
 - Variables:
     - Annotated variables: 10,037
     - Explicit `Any` variables: 299
@@ -10931,7 +10931,7 @@ The latest version of `types-tqdm` aims to provide accurate annotations for `tqd
 
 ### Number of lines
 
-1,622 (excluding blank lines)
+1,626 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10959,14 +10959,14 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
     - Annotated parameters: 938
     - Unannotated parameters: 133
     - Explicit `Any` parameters: 28
-    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 14
+    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 13
 - Returns:
     - Annotated returns: 173
     - Unannotated returns: 24
     - Explicit `Any` returns: 1
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 6
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 5
 - Variables:
-    - Annotated variables: 134
+    - Annotated variables: 135
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 45
 - Class definitions:
