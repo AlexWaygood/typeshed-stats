@@ -16,9 +16,9 @@ The latest version of `types-Authlib` aims to provide accurate annotations for `
 
 4,081 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *out of date*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
 
 ### Upload status: *uploaded*
 
@@ -1537,7 +1537,7 @@ The latest version of `types-aws-xray-sdk` aims to provide accurate annotations 
 
 ### Number of lines
 
-981 (excluding blank lines)
+979 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -2513,7 +2513,7 @@ The latest version of `types-console-menu` aims to provide accurate annotations 
 
 ### Number of lines
 
-747 (excluding blank lines)
+746 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -5256,7 +5256,7 @@ The latest version of `types-jsonnet` aims to provide accurate annotations for `
 
 ### Number of lines
 
-34 (excluding blank lines)
+33 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -6598,7 +6598,7 @@ The latest version of `types-openpyxl` aims to provide accurate annotations for 
 
 ### Number of lines
 
-13,132 (excluding blank lines)
+13,143 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -6623,19 +6623,19 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `openpyxl`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 3,704
-    - Unannotated parameters: 511
+    - Annotated parameters: 3,723
+    - Unannotated parameters: 503
     - Explicit `Any` parameters: 13
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 12
 - Returns:
-    - Annotated returns: 1,312
-    - Unannotated returns: 87
+    - Annotated returns: 1,322
+    - Unannotated returns: 81
     - Explicit `Any` returns: 11
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 7
 - Variables:
     - Annotated variables: 4,019
     - Explicit `Any` variables: 4
-    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 339
+    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 338
 - Class definitions:
     - Total class definitions: 603
     - Class definitions with `Any`: 1
@@ -9038,7 +9038,7 @@ The latest version of `types-pytz` aims to provide accurate annotations for `pyt
 
 ### Number of lines
 
-152 (excluding blank lines)
+151 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9099,7 +9099,7 @@ The latest version of `types-pywin32` aims to provide accurate annotations for `
 
 ### Number of lines
 
-39,954 (excluding blank lines)
+39,977 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9124,15 +9124,15 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `pywin32`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 4,372
-    - Unannotated parameters: 3,485
+    - Annotated parameters: 4,392
+    - Unannotated parameters: 3,475
     - Explicit `Any` parameters: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 340
 - Returns:
-    - Annotated returns: 4,219
-    - Unannotated returns: 1,796
+    - Annotated returns: 4,223
+    - Unannotated returns: 1,794
     - Explicit `Any` returns: 5
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 244
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 243
 - Variables:
     - Annotated variables: 29,638
     - Explicit `Any` variables: 0
@@ -9404,7 +9404,7 @@ The latest version of `types-ratelimit` aims to provide accurate annotations for
 
 ### Number of lines
 
-20 (excluding blank lines)
+18 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9467,9 +9467,9 @@ The latest version of `types-regex` aims to provide accurate annotations for `re
 
 914 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *out of date*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
 
 ### Upload status: *uploaded*
 
@@ -9896,7 +9896,7 @@ The latest version of `types-scp` aims to provide accurate annotations for `scp=
 
 ### Number of lines
 
-75 (excluding blank lines)
+74 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -11484,7 +11484,7 @@ The latest version of `types-waitress` aims to provide accurate annotations for 
 
 ### Number of lines
 
-640 (excluding blank lines)
+641 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -12275,7 +12275,7 @@ The latest version of `types-zxcvbn` aims to provide accurate annotations for `z
 
 ### Number of lines
 
-177 (excluding blank lines)
+173 (excluding blank lines)
 
 ### Package status: *up to date*
 
