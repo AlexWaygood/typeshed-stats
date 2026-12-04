@@ -563,7 +563,7 @@ The latest version of `types-PyMeeus` aims to provide accurate annotations for `
 
 ### Number of lines
 
-1,000 (excluding blank lines)
+1,005 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -1964,7 +1964,7 @@ The latest version of `types-channels` aims to provide accurate annotations for 
 
 ### Number of lines
 
-546 (excluding blank lines)
+544 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -4890,7 +4890,7 @@ The latest version of `types-httplib2` aims to provide accurate annotations for 
 
 ### Number of lines
 
-304 (excluding blank lines)
+303 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -6354,7 +6354,7 @@ The latest version of `types-networkx` aims to provide accurate annotations for 
 
 ### Number of lines
 
-8,200 (excluding blank lines)
+8,205 (excluding blank lines)
 
 ### Package status: *out of date*
 
@@ -7025,7 +7025,7 @@ The latest version of `types-pexpect` aims to provide accurate annotations for `
 
 ### Number of lines
 
-674 (excluding blank lines)
+669 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -7086,7 +7086,7 @@ The latest version of `types-pika-ts` aims to provide accurate annotations for `
 
 ### Number of lines
 
-2,632 (excluding blank lines)
+2,627 (excluding blank lines)
 
 ### Package status: *obsolete*
 
@@ -7456,7 +7456,7 @@ The latest version of `types-psycopg2` aims to provide accurate annotations for 
 
 ### Number of lines
 
-1,767 (excluding blank lines)
+1,765 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -8184,7 +8184,7 @@ The latest version of `types-pynput` aims to provide accurate annotations for `p
 
 ### Number of lines
 
-367 (excluding blank lines)
+366 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9282,7 +9282,7 @@ The latest version of `types-qrcode` aims to provide accurate annotations for `q
 
 ### Number of lines
 
-649 (excluding blank lines)
+650 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9307,12 +9307,12 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `qrcode`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 282
+    - Annotated parameters: 284
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 21
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 152
+    - Annotated returns: 151
     - Unannotated returns: 0
     - Explicit `Any` returns: 8
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
@@ -9321,7 +9321,7 @@ All files in this stubs package are tested with the stricter pyright settings in
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
-    - Total class definitions: 42
+    - Total class definitions: 43
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -9343,7 +9343,7 @@ The latest version of `types-rasterio` aims to provide accurate annotations for 
 
 ### Number of lines
 
-2,037 (excluding blank lines)
+2,042 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9526,7 +9526,7 @@ The latest version of `types-reportlab` aims to provide accurate annotations for
 
 ### Number of lines
 
-8,396 (excluding blank lines)
+8,398 (excluding blank lines)
 
 ### Package status: *out of date*
 
