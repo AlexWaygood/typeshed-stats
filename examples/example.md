@@ -380,7 +380,7 @@ The latest version of `types-Jetson.GPIO` aims to provide accurate annotations f
 
 ### Number of lines
 
-216 (excluding blank lines)
+214 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -1598,7 +1598,7 @@ The latest version of `types-behave` aims to provide accurate annotations for `b
 
 ### Number of lines
 
-141 (excluding blank lines)
+171 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -1623,13 +1623,13 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `behave`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 74
+    - Annotated parameters: 78
     - Unannotated parameters: 10
-    - Explicit `Any` parameters: 0
+    - Explicit `Any` parameters: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 2
 - Returns:
-    - Annotated returns: 53
-    - Unannotated returns: 3
+    - Annotated returns: 54
+    - Unannotated returns: 6
     - Explicit `Any` returns: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 6
 - Variables:
@@ -9648,7 +9648,7 @@ The latest version of `types-resampy` aims to provide accurate annotations for `
 
 ### Number of lines
 
-87 (excluding blank lines)
+85 (excluding blank lines)
 
 ### Package status: *up to date*
 
