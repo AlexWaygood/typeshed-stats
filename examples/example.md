@@ -5500,7 +5500,7 @@ The latest version of `types-keyboard` aims to provide accurate annotations for 
 
 ### Number of lines
 
-247 (excluding blank lines)
+243 (excluding blank lines)
 
 ### Package status: *up to date*
 
