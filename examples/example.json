@@ -252,7 +252,7 @@
     "version": "~=3.11.4",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 872,
+    "number_of_lines": 873,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -463,7 +463,7 @@
     "version": "==6.0.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 1344,
+    "number_of_lines": 1356,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -475,10 +475,10 @@
     },
     "pyright_setting": "NOT_STRICT",
     "annotation_stats": {
-      "annotated_parameters": 572,
+      "annotated_parameters": 580,
       "unannotated_parameters": 199,
-      "annotated_returns": 329,
-      "unannotated_returns": 51,
+      "annotated_returns": 331,
+      "unannotated_returns": 50,
       "explicit_Incomplete_parameters": 17,
       "explicit_Incomplete_returns": 19,
       "explicit_Any_parameters": 3,
@@ -2671,7 +2671,7 @@
     "version": "==27.0.1",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 3752,
+    "number_of_lines": 3748,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -3407,7 +3407,7 @@
     "version": "==1.39.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 729,
+    "number_of_lines": 733,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -3424,13 +3424,13 @@
       "annotated_returns": 134,
       "unannotated_returns": 10,
       "explicit_Incomplete_parameters": 4,
-      "explicit_Incomplete_returns": 7,
+      "explicit_Incomplete_returns": 3,
       "explicit_Any_parameters": 54,
       "explicit_Any_returns": 39,
-      "annotated_variables": 135,
+      "annotated_variables": 137,
       "explicit_Any_variables": 6,
       "explicit_Incomplete_variables": 4,
-      "classdefs": 50,
+      "classdefs": 51,
       "classdefs_with_Any": 0,
       "classdefs_with_Incomplete": 1
     }
@@ -4248,7 +4248,7 @@
     "version": "==7.2.2",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 2366,
+    "number_of_lines": 2363,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -4302,12 +4302,12 @@
       "annotated_returns": 317,
       "unannotated_returns": 72,
       "explicit_Incomplete_parameters": 0,
-      "explicit_Incomplete_returns": 4,
+      "explicit_Incomplete_returns": 0,
       "explicit_Any_parameters": 14,
       "explicit_Any_returns": 21,
       "annotated_variables": 521,
       "explicit_Any_variables": 60,
-      "explicit_Incomplete_variables": 2,
+      "explicit_Incomplete_variables": 1,
       "classdefs": 334,
       "classdefs_with_Any": 2,
       "classdefs_with_Incomplete": 0
@@ -4426,7 +4426,7 @@
     "version": "==2.0.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 174,
+    "number_of_lines": 171,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -4673,7 +4673,7 @@
     "version": "==2.3.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 273,
+    "number_of_lines": 272,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -4745,7 +4745,7 @@
     "version": "==0.13.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 405,
+    "number_of_lines": 402,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -4852,7 +4852,7 @@
     "version": "==3.5.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 1173,
+    "number_of_lines": 1170,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -5169,7 +5169,7 @@
     "version": "==0.33.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 5436,
+    "number_of_lines": 5439,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -6010,7 +6010,7 @@
     "version": "==0.0.0",
     "completeness_level": "STDLIB",
     "extra_description": null,
-    "number_of_lines": 71984,
+    "number_of_lines": 71976,
     "package_status": "STDLIB",
     "upload_status": "NOT_CURRENTLY_UPLOADED",
     "stubtest_settings": {
@@ -6024,13 +6024,13 @@
     },
     "pyright_setting": "STRICT_ON_SOME_FILES",
     "annotation_stats": {
-      "annotated_parameters": 30896,
+      "annotated_parameters": 30891,
       "unannotated_parameters": 560,
-      "annotated_returns": 17353,
+      "annotated_returns": 17348,
       "unannotated_returns": 207,
       "explicit_Incomplete_parameters": 22,
       "explicit_Incomplete_returns": 23,
-      "explicit_Any_parameters": 1972,
+      "explicit_Any_parameters": 1967,
       "explicit_Any_returns": 826,
       "annotated_variables": 10037,
       "explicit_Any_variables": 299,
@@ -6082,7 +6082,7 @@
     "version": "==0.10.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 62,
+    "number_of_lines": 75,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -6096,16 +6096,16 @@
     "annotation_stats": {
       "annotated_parameters": 21,
       "unannotated_parameters": 0,
-      "annotated_returns": 3,
+      "annotated_returns": 9,
       "unannotated_returns": 0,
       "explicit_Incomplete_parameters": 0,
       "explicit_Incomplete_returns": 0,
       "explicit_Any_parameters": 2,
-      "explicit_Any_returns": 0,
+      "explicit_Any_returns": 5,
       "annotated_variables": 23,
       "explicit_Any_variables": 0,
       "explicit_Incomplete_variables": 0,
-      "classdefs": 4,
+      "classdefs": 6,
       "classdefs_with_Any": 0,
       "classdefs_with_Incomplete": 0
     }
@@ -6360,7 +6360,7 @@
     "version": "==3.3.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 127,
+    "number_of_lines": 125,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -6887,7 +6887,7 @@
     "version": "==2.0.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 782,
+    "number_of_lines": 781,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -6957,7 +6957,7 @@
     "version": "~=1.0.1",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 117,
+    "number_of_lines": 128,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {

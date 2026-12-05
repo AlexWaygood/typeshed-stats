@@ -441,7 +441,7 @@ The latest version of `types-Markdown` aims to provide accurate annotations for 
 
 ### Number of lines
 
-872 (excluding blank lines)
+873 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -807,7 +807,7 @@ The latest version of `types-PyYAML` aims to provide accurate annotations for `P
 
 ### Number of lines
 
-1,344 (excluding blank lines)
+1,356 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -832,13 +832,13 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `PyYAML`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 572
+    - Annotated parameters: 580
     - Unannotated parameters: 199
     - Explicit `Any` parameters: 3
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 17
 - Returns:
-    - Annotated returns: 329
-    - Unannotated returns: 51
+    - Annotated returns: 331
+    - Unannotated returns: 50
     - Explicit `Any` returns: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 19
 - Variables:
@@ -4650,7 +4650,7 @@ The latest version of `types-gunicorn` aims to provide accurate annotations for 
 
 ### Number of lines
 
-3,752 (excluding blank lines)
+3,748 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -5927,7 +5927,7 @@ The latest version of `types-msal` aims to provide accurate annotations for `msa
 
 ### Number of lines
 
-729 (excluding blank lines)
+733 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -5960,13 +5960,13 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
     - Annotated returns: 134
     - Unannotated returns: 10
     - Explicit `Any` returns: 39
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 7
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 3
 - Variables:
-    - Annotated variables: 135
+    - Annotated variables: 137
     - Explicit `Any` variables: 6
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 4
 - Class definitions:
-    - Total class definitions: 50
+    - Total class definitions: 51
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 1
 
@@ -7395,7 +7395,7 @@ The latest version of `types-psutil` aims to provide accurate annotations for `p
 
 ### Number of lines
 
-2,366 (excluding blank lines)
+2,363 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -7489,11 +7489,11 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
     - Annotated returns: 317
     - Unannotated returns: 72
     - Explicit `Any` returns: 21
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 4
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
     - Annotated variables: 521
     - Explicit `Any` variables: 60
-    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 2
+    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 1
 - Class definitions:
     - Total class definitions: 334
     - Class definitions with `Any`: 2
@@ -7696,7 +7696,7 @@ The latest version of `types-pycocotools` aims to provide accurate annotations f
 
 ### Number of lines
 
-174 (excluding blank lines)
+171 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -8123,7 +8123,7 @@ The latest version of `types-pyluach` aims to provide accurate annotations for `
 
 ### Number of lines
 
-273 (excluding blank lines)
+272 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -8245,7 +8245,7 @@ The latest version of `types-pyogrio` aims to provide accurate annotations for `
 
 ### Number of lines
 
-405 (excluding blank lines)
+402 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -8428,7 +8428,7 @@ The latest version of `types-pyserial` aims to provide accurate annotations for 
 
 ### Number of lines
 
-1,173 (excluding blank lines)
+1,170 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -8977,7 +8977,7 @@ The latest version of `types-python-xlib` aims to provide accurate annotations f
 
 ### Number of lines
 
-5,436 (excluding blank lines)
+5,439 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10441,7 +10441,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Number of lines
 
-71,984 (excluding blank lines)
+71,976 (excluding blank lines)
 
 ### Package status: *stdlib*
 
@@ -10466,12 +10466,12 @@ Some files in this stubs package are tested with the stricter pyright settings i
 ### Statistics on the annotations in typeshed's stubs for the stdlib
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 30,896
+    - Annotated parameters: 30,891
     - Unannotated parameters: 560
-    - Explicit `Any` parameters: 1,972
+    - Explicit `Any` parameters: 1,967
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 22
 - Returns:
-    - Annotated returns: 17,353
+    - Annotated returns: 17,348
     - Unannotated returns: 207
     - Explicit `Any` returns: 826
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 23
@@ -10563,7 +10563,7 @@ The latest version of `types-tabulate` aims to provide accurate annotations for 
 
 ### Number of lines
 
-62 (excluding blank lines)
+75 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10593,16 +10593,16 @@ All files in this stubs package are tested with the stricter pyright settings in
     - Explicit `Any` parameters: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 3
+    - Annotated returns: 9
     - Unannotated returns: 0
-    - Explicit `Any` returns: 0
+    - Explicit `Any` returns: 5
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
     - Annotated variables: 23
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
-    - Total class definitions: 4
+    - Total class definitions: 6
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -11053,7 +11053,7 @@ The latest version of `types-ttkthemes` aims to provide accurate annotations for
 
 ### Number of lines
 
-127 (excluding blank lines)
+125 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -11972,7 +11972,7 @@ The latest version of `types-xlrd` aims to provide accurate annotations for `xlr
 
 ### Number of lines
 
-782 (excluding blank lines)
+781 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -12094,7 +12094,7 @@ The latest version of `types-xmltodict` aims to provide accurate annotations for
 
 ### Number of lines
 
-117 (excluding blank lines)
+128 (excluding blank lines)
 
 ### Package status: *up to date*
 
