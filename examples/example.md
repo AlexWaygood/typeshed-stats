@@ -405,7 +405,7 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `Markdown`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 332
+    - Annotated parameters: 334
     - Unannotated parameters: 31
     - Explicit `Any` parameters: 18
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
@@ -1659,7 +1659,7 @@ The latest version of `types-boltons` aims to provide accurate annotations for `
 
 ### Number of lines
 
-1,385 (excluding blank lines)
+1,391 (excluding blank lines)
 
 ### Package status: *out of date*
 
@@ -1684,12 +1684,12 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `boltons`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 629
-    - Unannotated parameters: 330
+    - Annotated parameters: 635
+    - Unannotated parameters: 329
     - Explicit `Any` parameters: 60
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 9
 - Returns:
-    - Annotated returns: 491
+    - Annotated returns: 493
     - Unannotated returns: 165
     - Explicit `Any` returns: 20
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 8
@@ -8550,7 +8550,7 @@ The latest version of `types-python-dateutil` aims to provide accurate annotatio
 
 ### Number of lines
 
-775 (excluding blank lines)
+804 (excluding blank lines)
 
 ### Package status: *out of date*
 
@@ -8575,12 +8575,12 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `python-dateutil`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 324
+    - Annotated parameters: 342
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 195
+    - Annotated returns: 198
     - Unannotated returns: 0
     - Explicit `Any` returns: 3
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
@@ -10380,7 +10380,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Number of lines
 
-71,985 (excluding blank lines)
+72,014 (excluding blank lines)
 
 ### Package status: *stdlib*
 
@@ -10405,14 +10405,14 @@ Some files in this stubs package are tested with the stricter pyright settings i
 ### Statistics on the annotations in typeshed's stubs for the stdlib
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 30,893
+    - Annotated parameters: 30,908
     - Unannotated parameters: 560
-    - Explicit `Any` parameters: 1,967
+    - Explicit `Any` parameters: 1,968
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 22
 - Returns:
-    - Annotated returns: 17,350
+    - Annotated returns: 17,357
     - Unannotated returns: 207
-    - Explicit `Any` returns: 826
+    - Explicit `Any` returns: 827
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 23
 - Variables:
     - Annotated variables: 10,037
@@ -10870,7 +10870,7 @@ The latest version of `types-tqdm` aims to provide accurate annotations for `tqd
 
 ### Number of lines
 
-1,626 (excluding blank lines)
+1,630 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10895,12 +10895,12 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `tqdm`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 938
+    - Annotated parameters: 942
     - Unannotated parameters: 133
     - Explicit `Any` parameters: 28
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 13
 - Returns:
-    - Annotated returns: 173
+    - Annotated returns: 174
     - Unannotated returns: 24
     - Explicit `Any` returns: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 5
@@ -11358,11 +11358,11 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-vobject` aims to provide accurate annotations for `vobject~=0.9.10`.
+The latest version of `types-vobject` aims to provide accurate annotations for `vobject~=0.9.12`.
 
 ### Number of lines
 
-577 (excluding blank lines)
+605 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -11387,21 +11387,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `vobject`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 177
+    - Annotated parameters: 188
     - Unannotated parameters: 123
     - Explicit `Any` parameters: 4
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 1
 - Returns:
-    - Annotated returns: 134
+    - Annotated returns: 146
     - Unannotated returns: 50
     - Explicit `Any` returns: 4
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 4
 - Variables:
-    - Annotated variables: 177
+    - Annotated variables: 187
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 38
 - Class definitions:
-    - Total class definitions: 57
+    - Total class definitions: 59
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
