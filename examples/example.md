@@ -3605,15 +3605,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-flake8-bugbear` aims to provide accurate annotations for `flake8-bugbear==26.12.10`.
+The latest version of `types-flake8-bugbear` aims to provide accurate annotations for `flake8-bugbear==26.12.14`.
 
 ### Number of lines
 
-288 (excluding blank lines)
+289 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -3634,12 +3634,12 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `flake8-bugbear`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 170
+    - Annotated parameters: 172
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 152
+    - Annotated returns: 153
     - Unannotated returns: 0
     - Explicit `Any` returns: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
@@ -4642,7 +4642,7 @@ Some files in this stubs package are tested with the stricter pyright settings i
 
 ### Version
 
-The latest version of `types-hdbcli` aims to provide accurate annotations for `hdbcli==2.30.*`.
+The latest version of `types-hdbcli` aims to provide accurate annotations for `hdbcli==2.31.*`.
 
 ### Number of lines
 
@@ -9038,7 +9038,7 @@ The latest version of `types-pywin32` aims to provide accurate annotations for `
 
 ### Number of lines
 
-39,977 (excluding blank lines)
+39,985 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9063,12 +9063,12 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `pywin32`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 4,392
+    - Annotated parameters: 4,394
     - Unannotated parameters: 3,475
     - Explicit `Any` parameters: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 340
 - Returns:
-    - Annotated returns: 4,223
+    - Annotated returns: 4,225
     - Unannotated returns: 1,794
     - Explicit `Any` returns: 5
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 243
@@ -9223,9 +9223,9 @@ The latest version of `types-qrcode` aims to provide accurate annotations for `q
 
 650 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *out of date*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
 
 ### Upload status: *uploaded*
 
