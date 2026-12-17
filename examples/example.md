@@ -10,15 +10,15 @@
 
 ### Version
 
-The latest version of `types-Authlib` aims to provide accurate annotations for `Authlib==1.9.11`.
+The latest version of `types-Authlib` aims to provide accurate annotations for `Authlib==1.9.12`.
 
 ### Number of lines
 
 4,082 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -1684,15 +1684,15 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `boltons`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 684
-    - Unannotated parameters: 322
+    - Annotated parameters: 688
+    - Unannotated parameters: 318
     - Explicit `Any` parameters: 60
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 9
 - Returns:
-    - Annotated returns: 518
-    - Unannotated returns: 161
+    - Annotated returns: 519
+    - Unannotated returns: 160
     - Explicit `Any` returns: 20
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 8
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 7
 - Variables:
     - Annotated variables: 234
     - Explicit `Any` variables: 7
@@ -4158,15 +4158,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-google-cloud-ndb` aims to provide accurate annotations for `google-cloud-ndb==2.6.*`.
+The latest version of `types-google-cloud-ndb` aims to provide accurate annotations for `google-cloud-ndb==2.7.*`.
 
 ### Number of lines
 
 1,570 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -4768,7 +4768,7 @@ The latest version of `types-html5lib` aims to provide accurate annotations for 
 
 ### Number of lines
 
-850 (excluding blank lines)
+851 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -4793,9 +4793,9 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `html5lib`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 204
-    - Unannotated parameters: 128
-    - Explicit `Any` parameters: 7
+    - Annotated parameters: 206
+    - Unannotated parameters: 126
+    - Explicit `Any` parameters: 8
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 6
 - Returns:
     - Annotated returns: 252
@@ -4804,8 +4804,8 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 6
 - Variables:
     - Annotated variables: 246
-    - Explicit `Any` variables: 0
-    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 68
+    - Explicit `Any` variables: 2
+    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 63
 - Class definitions:
     - Total class definitions: 42
     - Class definitions with `Any`: 0
@@ -5624,9 +5624,9 @@ The latest version of `types-lupa` aims to provide accurate annotations for `lup
 
 608 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *out of date*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
 
 ### Upload status: *uploaded*
 
@@ -7269,15 +7269,15 @@ Partially generated using [mypy-protobuf==5.1.0](https://github.com/nipunn1313/m
 
 ### Version
 
-The latest version of `types-protobuf` aims to provide accurate annotations for `protobuf~=7.36.2`.
+The latest version of `types-protobuf` aims to provide accurate annotations for `protobuf~=7.37.0`.
 
 ### Number of lines
 
 6,755 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -7875,15 +7875,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-pyflakes` aims to provide accurate annotations for `pyflakes==4.0.*`.
+The latest version of `types-pyflakes` aims to provide accurate annotations for `pyflakes==4.1.*`.
 
 ### Number of lines
 
 450 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -10380,7 +10380,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Number of lines
 
-72,046 (excluding blank lines)
+72,053 (excluding blank lines)
 
 ### Package status: *stdlib*
 
@@ -10407,16 +10407,16 @@ Some files in this stubs package are tested with the stricter pyright settings i
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
     - Annotated parameters: 30,914
     - Unannotated parameters: 560
-    - Explicit `Any` parameters: 1,969
+    - Explicit `Any` parameters: 1,968
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 22
 - Returns:
-    - Annotated returns: 17,359
+    - Annotated returns: 17,365
     - Unannotated returns: 207
-    - Explicit `Any` returns: 829
+    - Explicit `Any` returns: 827
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 23
 - Variables:
-    - Annotated variables: 10,038
-    - Explicit `Any` variables: 299
+    - Annotated variables: 10,032
+    - Explicit `Any` variables: 298
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 234
 - Class definitions:
     - Total class definitions: 3,311
@@ -10563,15 +10563,15 @@ Partially generated using [mypy-protobuf==5.1.0](https://github.com/nipunn1313/m
 
 ### Version
 
-The latest version of `types-tensorflow` aims to provide accurate annotations for `tensorflow~=2.21.0`.
+The latest version of `types-tensorflow` aims to provide accurate annotations for `tensorflow~=2.22.0`.
 
 ### Number of lines
 
 28,889 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
