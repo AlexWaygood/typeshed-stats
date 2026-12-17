@@ -380,7 +380,7 @@ The latest version of `types-Markdown` aims to provide accurate annotations for 
 
 ### Number of lines
 
-871 (excluding blank lines)
+877 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -410,12 +410,12 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
     - Explicit `Any` parameters: 18
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 252
-    - Unannotated returns: 3
+    - Annotated returns: 253
+    - Unannotated returns: 2
     - Explicit `Any` returns: 4
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
-    - Annotated variables: 257
+    - Annotated variables: 259
     - Explicit `Any` variables: 11
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
@@ -1537,7 +1537,7 @@ The latest version of `types-behave` aims to provide accurate annotations for `b
 
 ### Number of lines
 
-171 (excluding blank lines)
+181 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -1562,21 +1562,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `behave`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 78
+    - Annotated parameters: 90
     - Unannotated parameters: 10
-    - Explicit `Any` parameters: 1
+    - Explicit `Any` parameters: 4
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 2
 - Returns:
-    - Annotated returns: 54
+    - Annotated returns: 59
     - Unannotated returns: 6
-    - Explicit `Any` returns: 0
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 6
+    - Explicit `Any` returns: 3
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 5
 - Variables:
     - Annotated variables: 22
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 4
 - Class definitions:
-    - Total class definitions: 4
+    - Total class definitions: 5
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -1659,7 +1659,7 @@ The latest version of `types-boltons` aims to provide accurate annotations for `
 
 ### Number of lines
 
-1,453 (excluding blank lines)
+1,460 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -1684,13 +1684,13 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `boltons`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 679
-    - Unannotated parameters: 325
-    - Explicit `Any` parameters: 59
+    - Annotated parameters: 684
+    - Unannotated parameters: 322
+    - Explicit `Any` parameters: 60
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 9
 - Returns:
-    - Annotated returns: 515
-    - Unannotated returns: 162
+    - Annotated returns: 518
+    - Unannotated returns: 161
     - Explicit `Any` returns: 20
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 8
 - Variables:
@@ -1716,15 +1716,15 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 
 ### Version
 
-The latest version of `types-braintree` aims to provide accurate annotations for `braintree==4.47.*`.
+The latest version of `types-braintree` aims to provide accurate annotations for `braintree==4.48.*`.
 
 ### Number of lines
 
-3,809 (excluding blank lines)
+3,822 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -1745,21 +1745,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `braintree`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 341
+    - Annotated parameters: 345
     - Unannotated parameters: 317
     - Explicit `Any` parameters: 7
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 42
 - Returns:
-    - Annotated returns: 476
+    - Annotated returns: 479
     - Unannotated returns: 104
     - Explicit `Any` returns: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 6
 - Variables:
-    - Annotated variables: 1,621
+    - Annotated variables: 1,626
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 117
 - Class definitions:
-    - Total class definitions: 322
+    - Total class definitions: 323
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -1842,7 +1842,7 @@ The latest version of `types-cffi` aims to provide accurate annotations for `cff
 
 ### Number of lines
 
-851 (excluding blank lines)
+848 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -1867,19 +1867,19 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `cffi`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 337
-    - Unannotated parameters: 211
+    - Annotated parameters: 348
+    - Unannotated parameters: 197
     - Explicit `Any` parameters: 34
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 240
-    - Unannotated returns: 85
+    - Annotated returns: 245
+    - Unannotated returns: 77
     - Explicit `Any` returns: 8
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 1
 - Variables:
     - Annotated variables: 255
     - Explicit `Any` variables: 0
-    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 75
+    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 59
 - Class definitions:
     - Total class definitions: 52
     - Class definitions with `Any`: 0
@@ -2570,15 +2570,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-croniter` aims to provide accurate annotations for `croniter==7.0.0`.
+The latest version of `types-croniter` aims to provide accurate annotations for `croniter==8.0.0`.
 
 ### Number of lines
 
-370 (excluding blank lines)
+377 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -2599,7 +2599,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `croniter`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 168
+    - Annotated parameters: 173
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
@@ -2609,7 +2609,7 @@ All files in this stubs package are tested with the stricter pyright settings in
     - Explicit `Any` returns: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
-    - Annotated variables: 50
+    - Annotated variables: 52
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
@@ -2999,7 +2999,7 @@ The latest version of `types-docker` aims to provide accurate annotations for `d
 
 ### Number of lines
 
-3,042 (excluding blank lines)
+3,044 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -3024,15 +3024,15 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `docker`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 1,614
-    - Unannotated parameters: 200
+    - Annotated parameters: 1,615
+    - Unannotated parameters: 199
     - Explicit `Any` parameters: 48
-    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 22
+    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 23
 - Returns:
-    - Annotated returns: 493
-    - Unannotated returns: 99
+    - Annotated returns: 500
+    - Unannotated returns: 92
     - Explicit `Any` returns: 36
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 13
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 16
 - Variables:
     - Annotated variables: 232
     - Explicit `Any` variables: 1
@@ -3849,15 +3849,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-flake8-simplify` aims to provide accurate annotations for `flake8-simplify==0.30.*`.
+The latest version of `types-flake8-simplify` aims to provide accurate annotations for `flake8-simplify==0.31.*`.
 
 ### Number of lines
 
-121 (excluding blank lines)
+128 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -3878,21 +3878,21 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `flake8-simplify`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 75
+    - Annotated parameters: 67
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 72
+    - Annotated returns: 64
     - Unannotated returns: 0
     - Explicit `Any` returns: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
-    - Annotated variables: 15
-    - Explicit `Any` variables: 0
-    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 2
+    - Annotated variables: 8
+    - Explicit `Any` variables: 1
+    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
-    - Total class definitions: 7
+    - Total class definitions: 4
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -4187,13 +4187,13 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `google-cloud-ndb`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 371
-    - Unannotated parameters: 499
+    - Annotated parameters: 381
+    - Unannotated parameters: 489
     - Explicit `Any` parameters: 5
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 241
-    - Unannotated returns: 204
+    - Annotated returns: 245
+    - Unannotated returns: 200
     - Explicit `Any` returns: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
@@ -4280,15 +4280,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-grpcio` aims to provide accurate annotations for `grpcio~=1.85.0`.
+The latest version of `types-grpcio` aims to provide accurate annotations for `grpcio~=1.86.1`.
 
 ### Number of lines
 
-1,006 (excluding blank lines)
+1,008 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -5008,15 +5008,15 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 
 ### Version
 
-The latest version of `types-ibm-db` aims to provide accurate annotations for `ibm-db==3.3.0`.
+The latest version of `types-ibm-db` aims to provide accurate annotations for `ibm-db==3.4.0`.
 
 ### Number of lines
 
-367 (excluding blank lines)
+381 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -5037,17 +5037,17 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `ibm-db`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 187
+    - Annotated parameters: 194
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 81
+    - Annotated returns: 85
     - Unannotated returns: 0
     - Explicit `Any` returns: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
-    - Annotated variables: 207
+    - Annotated variables: 216
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
@@ -5313,15 +5313,15 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 
 ### Version
 
-The latest version of `types-jwcrypto` aims to provide accurate annotations for `jwcrypto==1.6.1`.
+The latest version of `types-jwcrypto` aims to provide accurate annotations for `jwcrypto==1.6.4`.
 
 ### Number of lines
 
-520 (excluding blank lines)
+545 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -5342,21 +5342,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `jwcrypto`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 162
+    - Annotated parameters: 179
     - Unannotated parameters: 34
-    - Explicit `Any` parameters: 6
+    - Explicit `Any` parameters: 13
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 133
+    - Annotated returns: 140
     - Unannotated returns: 14
-    - Explicit `Any` returns: 11
+    - Explicit `Any` returns: 14
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 1
 - Variables:
-    - Annotated variables: 67
+    - Annotated variables: 69
     - Explicit `Any` variables: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 3
 - Class definitions:
-    - Total class definitions: 42
+    - Total class definitions: 44
     - Class definitions with `Any`: 1
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -5862,15 +5862,15 @@ Some files in this stubs package are tested with the stricter pyright settings i
 
 ### Version
 
-The latest version of `types-msal` aims to provide accurate annotations for `msal==1.39.*`.
+The latest version of `types-msal` aims to provide accurate annotations for `msal==1.40.*`.
 
 ### Number of lines
 
-733 (excluding blank lines)
+740 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -5891,7 +5891,7 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `msal`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 309
+    - Annotated parameters: 310
     - Unannotated parameters: 124
     - Explicit `Any` parameters: 54
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 4
@@ -5901,11 +5901,11 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
     - Explicit `Any` returns: 39
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 3
 - Variables:
-    - Annotated variables: 137
+    - Annotated variables: 142
     - Explicit `Any` variables: 6
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 4
 - Class definitions:
-    - Total class definitions: 51
+    - Total class definitions: 52
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 1
 
@@ -6289,15 +6289,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-networkx` aims to provide accurate annotations for `networkx==3.6.1`.
+The latest version of `types-networkx` aims to provide accurate annotations for `networkx==3.7`.
 
 ### Number of lines
 
-8,227 (excluding blank lines)
+8,415 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -6318,21 +6318,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `networkx`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 3,693
-    - Unannotated parameters: 762
-    - Explicit `Any` parameters: 37
-    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 432
+    - Annotated parameters: 3,802
+    - Unannotated parameters: 756
+    - Explicit `Any` parameters: 43
+    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 436
 - Returns:
-    - Annotated returns: 1,310
-    - Unannotated returns: 292
+    - Annotated returns: 1,333
+    - Unannotated returns: 290
     - Explicit `Any` returns: 10
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 392
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 388
 - Variables:
-    - Annotated variables: 387
+    - Annotated variables: 370
     - Explicit `Any` variables: 5
-    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 240
+    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 223
 - Class definitions:
-    - Total class definitions: 131
+    - Total class definitions: 129
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 1
 
@@ -6350,15 +6350,15 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 
 ### Version
 
-The latest version of `types-oauthlib` aims to provide accurate annotations for `oauthlib==4.0.0`.
+The latest version of `types-oauthlib` aims to provide accurate annotations for `oauthlib==4.0.1`.
 
 ### Number of lines
 
-1,905 (excluding blank lines)
+1,916 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -6379,17 +6379,17 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `oauthlib`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 751
-    - Unannotated parameters: 221
+    - Annotated parameters: 756
+    - Unannotated parameters: 223
     - Explicit `Any` parameters: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 25
 - Returns:
-    - Annotated returns: 318
+    - Annotated returns: 321
     - Unannotated returns: 61
     - Explicit `Any` returns: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 11
 - Variables:
-    - Annotated variables: 372
+    - Annotated variables: 378
     - Explicit `Any` variables: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 69
 - Class definitions:
@@ -7086,7 +7086,7 @@ The latest version of `types-polib` aims to provide accurate annotations for `po
 
 ### Number of lines
 
-219 (excluding blank lines)
+235 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -7257,7 +7257,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Extra description
 
-Partially generated using [mypy-protobuf==3.6.0](https://github.com/nipunn1313/mypy-protobuf/tree/v3.6.0) and libprotoc 35.1 on [protobuf v35.1](https://github.com/protocolbuffers/protobuf/releases/tag/v35.1) (python `protobuf==7.35.1`).
+Partially generated using [mypy-protobuf==5.1.0](https://github.com/nipunn1313/mypy-protobuf/tree/v5.1.0) and libprotoc 35.1 on [protobuf v36.2](https://github.com/protocolbuffers/protobuf/releases/tag/v36.2) (python `protobuf==7.36.2`).
 
 ### Upstream repo URL
 
@@ -7269,11 +7269,11 @@ Partially generated using [mypy-protobuf==3.6.0](https://github.com/nipunn1313/m
 
 ### Version
 
-The latest version of `types-protobuf` aims to provide accurate annotations for `protobuf~=7.35.1`.
+The latest version of `types-protobuf` aims to provide accurate annotations for `protobuf~=7.36.2`.
 
 ### Number of lines
 
-6,529 (excluding blank lines)
+6,755 (excluding blank lines)
 
 ### Package status: *out of date*
 
@@ -7298,21 +7298,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `protobuf`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 1,255
+    - Annotated parameters: 1,365
     - Unannotated parameters: 175
     - Explicit `Any` parameters: 46
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 869
+    - Annotated returns: 980
     - Unannotated returns: 10
     - Explicit `Any` returns: 19
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
-    - Annotated variables: 1,115
+    - Annotated variables: 1,345
     - Explicit `Any` variables: 8
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
-    - Total class definitions: 233
+    - Total class definitions: 239
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -7334,7 +7334,7 @@ The latest version of `types-psutil` aims to provide accurate annotations for `p
 
 ### Number of lines
 
-2,363 (excluding blank lines)
+2,369 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -7359,12 +7359,12 @@ Some files in this stubs package are tested with the stricter pyright settings i
 ### Statistics on the annotations in typeshed's stubs for `psutil`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 493
+    - Annotated parameters: 498
     - Unannotated parameters: 2
     - Explicit `Any` parameters: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 1
 - Returns:
-    - Annotated returns: 696
+    - Annotated returns: 699
     - Unannotated returns: 1
     - Explicit `Any` returns: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 2
@@ -9156,15 +9156,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-qrbill` aims to provide accurate annotations for `qrbill==1.2.*`.
+The latest version of `types-qrbill` aims to provide accurate annotations for `qrbill==1.3.*`.
 
 ### Number of lines
 
-186 (excluding blank lines)
+190 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -9185,12 +9185,12 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `qrbill`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 99
+    - Annotated parameters: 100
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 31
+    - Annotated returns: 33
     - Unannotated returns: 0
     - Explicit `Any` returns: 4
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
@@ -9217,15 +9217,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-qrcode` aims to provide accurate annotations for `qrcode==8.2.*`.
+The latest version of `types-qrcode` aims to provide accurate annotations for `qrcode==8.3.*`.
 
 ### Number of lines
 
-650 (excluding blank lines)
+668 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -9237,7 +9237,7 @@ Objects missing from the stub cause stubtest to emit an error in typeshed's CI.
 
 In CI, stubtest is run on `linux` only.
 
-Typeshed currently has 9 unique allowlist entries for `qrcode` when running stubtest in CI.
+Typeshed currently has 10 unique allowlist entries for `qrcode` when running stubtest in CI.
 
 ### Pyright settings in CI: *strict*
 
@@ -9246,21 +9246,21 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `qrcode`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 284
+    - Annotated parameters: 289
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 21
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 151
+    - Annotated returns: 154
     - Unannotated returns: 0
     - Explicit `Any` returns: 8
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
-    - Annotated variables: 151
+    - Annotated variables: 154
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
-    - Total class definitions: 43
+    - Total class definitions: 44
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -9896,7 +9896,7 @@ The latest version of `types-seaborn` aims to provide accurate annotations for `
 
 ### Number of lines
 
-2,620 (excluding blank lines)
+2,621 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10380,7 +10380,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Number of lines
 
-72,036 (excluding blank lines)
+72,046 (excluding blank lines)
 
 ### Package status: *stdlib*
 
@@ -10405,14 +10405,14 @@ Some files in this stubs package are tested with the stricter pyright settings i
 ### Statistics on the annotations in typeshed's stubs for the stdlib
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 30,911
+    - Annotated parameters: 30,914
     - Unannotated parameters: 560
-    - Explicit `Any` parameters: 1,968
+    - Explicit `Any` parameters: 1,969
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 22
 - Returns:
-    - Annotated returns: 17,358
+    - Annotated returns: 17,359
     - Unannotated returns: 207
-    - Explicit `Any` returns: 827
+    - Explicit `Any` returns: 829
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 23
 - Variables:
     - Annotated variables: 10,038
@@ -10420,7 +10420,7 @@ Some files in this stubs package are tested with the stricter pyright settings i
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 234
 - Class definitions:
     - Total class definitions: 3,311
-    - Class definitions with `Any`: 32
+    - Class definitions with `Any`: 31
     - Class definitions marked as at least partially `Incomplete`: 0
 
 ---
@@ -10502,7 +10502,7 @@ The latest version of `types-tabulate` aims to provide accurate annotations for 
 
 ### Number of lines
 
-75 (excluding blank lines)
+76 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10872,7 +10872,7 @@ The latest version of `types-tqdm` aims to provide accurate annotations for `tqd
 
 ### Number of lines
 
-1,700 (excluding blank lines)
+1,767 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10897,12 +10897,12 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `tqdm`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 972
+    - Annotated parameters: 1,027
     - Unannotated parameters: 136
     - Explicit `Any` parameters: 31
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 23
 - Returns:
-    - Annotated returns: 179
+    - Annotated returns: 181
     - Unannotated returns: 24
     - Explicit `Any` returns: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 4
@@ -12092,15 +12092,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-yt-dlp` aims to provide accurate annotations for `yt-dlp==2026.8.19`.
+The latest version of `types-yt-dlp` aims to provide accurate annotations for `yt-dlp==2026.12.12`.
 
 ### Number of lines
 
-3,313 (excluding blank lines)
+3,318 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -12121,12 +12121,12 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `yt-dlp`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 2,033
+    - Annotated parameters: 2,037
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 281
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 924
+    - Annotated returns: 925
     - Unannotated returns: 0
     - Explicit `Any` returns: 129
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
