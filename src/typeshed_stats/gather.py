@@ -467,8 +467,8 @@ def get_stubtest_strictness(
         ...     rpi_gpio_setting = get_stubtest_strictness(
         ...         "RPi.GPIO", typeshed_dir=typeshed
         ...     )
-        ...     tensorflow_setting = get_stubtest_strictness(
-        ...         "tensorflow", typeshed_dir=typeshed
+        ...     protobuf_setting = get_stubtest_strictness(
+        ...         "protobuf", typeshed_dir=typeshed
         ...     )
         >>> stdlib_setting
         StubtestStrictness.ERROR_ON_MISSING_STUB
@@ -480,8 +480,8 @@ def get_stubtest_strictness(
         <BLANKLINE>
         >>> rpi_gpio_setting
         StubtestStrictness.SKIPPED
-        >>> tensorflow_setting
-        StubtestStrictness.SKIPPED
+        >>> protobuf_setting
+        StubtestStrictness.MISSING_STUBS_IGNORED
     """
     if package_name == "stdlib":
         return StubtestStrictness.ERROR_ON_MISSING_STUB
