@@ -42,8 +42,7 @@ _CATTRS_CONVERTER.register_unstructure_hook(Path, Path.as_posix)
 _CATTRS_CONVERTER.register_unstructure_hook(StubVersion, str)
 _CATTRS_CONVERTER.register_structure_hook(_NiceReprEnum, lambda d, t: t[d])
 _CATTRS_CONVERTER.register_structure_hook(
-    Path,
-    lambda d, t: Path(d),  # ruff: ignore[unused-lambda-argument]
+    Path, lambda d, _: Path(d)
 )  # pragma: no branch
 _CATTRS_CONVERTER.register_structure_hook(StubVersion, StubVersion)
 
