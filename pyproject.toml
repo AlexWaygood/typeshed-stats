@@ -107,8 +107,8 @@ select = [
     # a somewhat random selection of rules that highlighted real issues
     # when I ran `uvx ruff --select=ALL` and did not have any false positives
     "self-assigning-variable",
-    "read-whole-file",
-    "write-whole-file",
+    "manual-path-read",
+    "manual-path-write",
     "subprocess-run-without-check",
 ]
 ignore = [
