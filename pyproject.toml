@@ -29,7 +29,7 @@ classifiers = [
 dependencies = [
     "attrs>=22.2.0",
     "cattrs",
-    "aiohttp[speedups]>=3.9.0",
+    "aiohttp[speedups]>=3.14.4",
     "packaging",
     "pathspec>=1.1",
     "Jinja2>=3",
