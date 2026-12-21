@@ -2570,15 +2570,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-croniter` aims to provide accurate annotations for `croniter==8.0.0`.
+The latest version of `types-croniter` aims to provide accurate annotations for `croniter==8.0.1`.
 
 ### Number of lines
 
-377 (excluding blank lines)
+379 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -2599,7 +2599,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `croniter`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 173
+    - Annotated parameters: 175
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
@@ -3548,7 +3548,7 @@ The latest version of `types-flake8` aims to provide accurate annotations for `f
 
 ### Number of lines
 
-572 (excluding blank lines)
+574 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -3585,7 +3585,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 - Variables:
     - Annotated variables: 185
     - Explicit `Any` variables: 1
-    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 90
+    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 76
 - Class definitions:
     - Total class definitions: 39
     - Class definitions with `Any`: 0
@@ -3611,9 +3611,9 @@ The latest version of `types-flake8-bugbear` aims to provide accurate annotation
 
 290 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *out of date*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
 
 ### Upload status: *uploaded*
 
@@ -10085,9 +10085,9 @@ The latest version of `types-simple-websocket` aims to provide accurate annotati
 
 304 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *out of date*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
 
 ### Upload status: *uploaded*
 
