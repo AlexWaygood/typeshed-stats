@@ -41,7 +41,7 @@ colorama,types-colorama,https://github.com/tartley/colorama,==0.4.*,COMPLETE,-,2
 colorful,types-colorful,https://github.com/timofurrer/colorful,==0.5.*,COMPLETE,-,128,UP_TO_DATE,UPLOADED,NOT_STRICT,73,1,49,0,0,0,0,1,40,0,0,6,0,0,ERROR_ON_MISSING_STUB,linux,0
 console-menu,types-console-menu,https://github.com/aegirhall/console-menu,==0.8.*,COMPLETE,-,746,UP_TO_DATE,UPLOADED,STRICT,222,0,279,0,0,0,7,1,58,3,1,39,0,0,ERROR_ON_MISSING_STUB,linux,0
 convertdate,types-convertdate,https://github.com/fitnr/convertdate,==2.5.1,COMPLETE,-,566,UP_TO_DATE,UPLOADED,STRICT,488,0,267,0,0,0,0,0,135,0,0,2,0,0,ERROR_ON_MISSING_STUB,linux,0
-croniter,types-croniter,https://github.com/pallets-eco/croniter,==8.0.0,COMPLETE,-,377,UP_TO_DATE,UPLOADED,STRICT,173,0,39,0,0,0,1,0,52,0,0,9,0,0,ERROR_ON_MISSING_STUB,linux,1
+croniter,types-croniter,https://github.com/pallets-eco/croniter,==8.0.0,COMPLETE,-,377,OUT_OF_DATE,UPLOADED,STRICT,173,0,39,0,0,0,1,0,52,0,0,9,0,0,ERROR_ON_MISSING_STUB,linux,1
 datauri,types-datauri,https://github.com/eclecticiq/python-data-uri,==1.1.*,COMPLETE,-,15,UP_TO_DATE,UPLOADED,STRICT,6,0,5,0,0,0,0,0,4,0,0,2,0,0,ERROR_ON_MISSING_STUB,linux,0
 dateparser,types-dateparser,https://github.com/scrapinghub/dateparser,==1.5.*,COMPLETE,-,893,UP_TO_DATE,UPLOADED,NOT_STRICT,396,4,178,1,5,1,16,1,199,0,2,48,0,0,ERROR_ON_MISSING_STUB,linux,8
 defusedxml,types-defusedxml,https://github.com/tiran/defusedxml,==0.7.*,COMPLETE,-,354,UP_TO_DATE,UPLOADED,NOT_STRICT,202,20,50,13,0,0,0,1,42,0,3,15,0,0,ERROR_ON_MISSING_STUB,linux,0
@@ -58,7 +58,7 @@ et_xmlfile,types-et_xmlfile,https://foss.heptapod.net/openpyxl/et_xmlfile,==2.0.
 fanstatic,types-fanstatic,https://github.com/zopefoundation/fanstatic,==1.8.*,COMPLETE,-,606,UP_TO_DATE,UPLOADED,STRICT,167,0,135,0,0,0,8,4,128,0,0,50,0,0,ERROR_ON_MISSING_STUB,linux,30
 first,types-first,https://github.com/hynek/first,==2.0.*,COMPLETE,-,26,UP_TO_DATE,UPLOADED,STRICT,21,0,9,0,0,0,3,0,2,0,0,0,0,0,ERROR_ON_MISSING_STUB,linux,0
 flake8,types-flake8,https://github.com/pycqa/flake8,==7.5.*,COMPLETE,-,572,UP_TO_DATE,UPLOADED,STRICT,223,0,165,0,0,0,35,8,185,1,90,39,0,0,ERROR_ON_MISSING_STUB,linux,1
-flake8-bugbear,types-flake8-bugbear,https://github.com/PyCQA/flake8-bugbear,==26.12.17,COMPLETE,-,288,OUT_OF_DATE,UPLOADED,STRICT,172,0,153,0,0,0,1,2,70,0,0,18,0,0,ERROR_ON_MISSING_STUB,linux,17
+flake8-bugbear,types-flake8-bugbear,https://github.com/PyCQA/flake8-bugbear,==26.12.18,COMPLETE,-,290,UP_TO_DATE,UPLOADED,STRICT,174,0,155,0,0,0,1,2,70,0,0,18,0,0,ERROR_ON_MISSING_STUB,linux,17
 flake8-builtins,types-flake8-builtins,https://github.com/gforcada/flake8-builtins,==3.2.*,COMPLETE,-,39,UP_TO_DATE,UPLOADED,STRICT,17,0,15,0,0,0,0,0,13,0,0,1,0,0,ERROR_ON_MISSING_STUB,linux,0
 flake8-docstrings,types-flake8-docstrings,https://github.com/pycqa/flake8-docstrings,==1.7.*,COMPLETE,-,21,UP_TO_DATE,UPLOADED,STRICT,5,0,4,0,0,0,0,0,7,1,0,1,0,0,ERROR_ON_MISSING_STUB,linux,0
 flake8-rst-docstrings,types-flake8-rst-docstrings,https://github.com/peterjc/flake8-rst-docstrings,==0.4.*,COMPLETE,-,31,UP_TO_DATE,UPLOADED,STRICT,10,0,5,0,0,0,1,0,12,0,0,1,0,0,ERROR_ON_MISSING_STUB,linux,0
