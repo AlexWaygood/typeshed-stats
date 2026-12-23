@@ -9038,7 +9038,7 @@ The latest version of `types-pywin32` aims to provide accurate annotations for `
 
 ### Number of lines
 
-40,051 (excluding blank lines)
+40,096 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9063,21 +9063,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `pywin32`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 4,411
+    - Annotated parameters: 4,410
     - Unannotated parameters: 3,475
     - Explicit `Any` parameters: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 340
 - Returns:
-    - Annotated returns: 4,281
-    - Unannotated returns: 1,772
+    - Annotated returns: 4,278
+    - Unannotated returns: 1,774
     - Explicit `Any` returns: 5
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 243
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 244
 - Variables:
     - Annotated variables: 29,682
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 389
 - Class definitions:
-    - Total class definitions: 790
+    - Total class definitions: 767
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -9754,6 +9754,67 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ---
 
+## Info on typeshed's stubs for `ruamel.yaml`
+
+### Upstream repo URL
+
+[https://sourceforge.net/p/ruamel-yaml/code/](https://sourceforge.net/p/ruamel-yaml/code/)
+
+### Stub distribution name
+
+`types-ruamel.yaml`
+
+### Version
+
+The latest version of `types-ruamel.yaml` aims to provide accurate annotations for `ruamel.yaml==0.19.*`.
+
+### Number of lines
+
+2,538 (excluding blank lines)
+
+### Package status: *up to date*
+
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+
+### Upload status: *uploaded*
+
+These stubs are currently uploaded to PyPI.
+
+### Stubtest settings in CI: *error on missing stub*
+
+Objects missing from the stub cause stubtest to emit an error in typeshed's CI.
+
+In CI, stubtest is run on `linux` only.
+
+Typeshed currently has 40 unique allowlist entries for `ruamel.yaml` when running stubtest in CI.
+
+### Pyright settings in CI: *not strict*
+
+This package is tested with pyright in typeshed's CI, but all files in this stubs package are excluded from the stricter pyright settings.
+
+### Statistics on the annotations in typeshed's stubs for `ruamel.yaml`
+
+- Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
+    - Annotated parameters: 1,181
+    - Unannotated parameters: 75
+    - Explicit `Any` parameters: 8
+    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 1
+- Returns:
+    - Annotated returns: 809
+    - Unannotated returns: 5
+    - Explicit `Any` returns: 2
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
+- Variables:
+    - Annotated variables: 400
+    - Explicit `Any` variables: 0
+    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 3
+- Class definitions:
+    - Total class definitions: 171
+    - Class definitions with `Any`: 0
+    - Class definitions marked as at least partially `Incomplete`: 0
+
+---
+
 ## Info on typeshed's stubs for `s2clientprotocol`
 
 ### Extra description
@@ -10380,7 +10441,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Number of lines
 
-71,939 (excluding blank lines)
+71,971 (excluding blank lines)
 
 ### Package status: *stdlib*
 
@@ -10405,22 +10466,22 @@ Some files in this stubs package are tested with the stricter pyright settings i
 ### Statistics on the annotations in typeshed's stubs for the stdlib
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 30,855
+    - Annotated parameters: 30,869
     - Unannotated parameters: 560
-    - Explicit `Any` parameters: 1,964
+    - Explicit `Any` parameters: 1,971
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 22
 - Returns:
-    - Annotated returns: 17,356
+    - Annotated returns: 17,372
     - Unannotated returns: 207
-    - Explicit `Any` returns: 827
+    - Explicit `Any` returns: 835
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 22
 - Variables:
     - Annotated variables: 10,032
     - Explicit `Any` variables: 298
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 233
 - Class definitions:
-    - Total class definitions: 3,311
-    - Class definitions with `Any`: 31
+    - Total class definitions: 3,312
+    - Class definitions with `Any`: 32
     - Class definitions marked as at least partially `Incomplete`: 0
 
 ---
