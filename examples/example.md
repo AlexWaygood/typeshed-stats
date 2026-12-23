@@ -4589,7 +4589,7 @@ The latest version of `types-gunicorn` aims to provide accurate annotations for 
 
 ### Number of lines
 
-3,753 (excluding blank lines)
+3,755 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9038,7 +9038,7 @@ The latest version of `types-pywin32` aims to provide accurate annotations for `
 
 ### Number of lines
 
-40,096 (excluding blank lines)
+40,171 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9063,21 +9063,21 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `pywin32`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 4,410
-    - Unannotated parameters: 3,475
+    - Annotated parameters: 4,457
+    - Unannotated parameters: 3,441
     - Explicit `Any` parameters: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 340
 - Returns:
-    - Annotated returns: 4,278
-    - Unannotated returns: 1,774
+    - Annotated returns: 4,288
+    - Unannotated returns: 1,767
     - Explicit `Any` returns: 5
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 244
+    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 240
 - Variables:
-    - Annotated variables: 29,682
+    - Annotated variables: 29,700
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 389
 - Class definitions:
-    - Total class definitions: 767
+    - Total class definitions: 768
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 
@@ -9406,9 +9406,9 @@ The latest version of `types-regex` aims to provide accurate annotations for `re
 
 918 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *out of date*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
 
 ### Upload status: *uploaded*
 
@@ -10083,7 +10083,7 @@ The latest version of `types-shapely` aims to provide accurate annotations for `
 
 ### Number of lines
 
-3,224 (excluding blank lines)
+3,294 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10108,12 +10108,12 @@ All files in this stubs package are excluded from the pyright check in typeshed'
 ### Statistics on the annotations in typeshed's stubs for `shapely`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 1,907
+    - Annotated parameters: 1,954
     - Unannotated parameters: 112
     - Explicit `Any` parameters: 14
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 765
+    - Annotated returns: 797
     - Unannotated returns: 0
     - Explicit `Any` returns: 4
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0

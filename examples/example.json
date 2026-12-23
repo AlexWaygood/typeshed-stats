@@ -2636,7 +2636,7 @@
     "version": "==27.0.1",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 3753,
+    "number_of_lines": 3755,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -5204,7 +5204,7 @@
     "version": "==312.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 40096,
+    "number_of_lines": 40171,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -5216,18 +5216,18 @@
     },
     "pyright_setting": "NOT_STRICT",
     "annotation_stats": {
-      "annotated_parameters": 4410,
-      "unannotated_parameters": 3475,
-      "annotated_returns": 4278,
-      "unannotated_returns": 1774,
+      "annotated_parameters": 4457,
+      "unannotated_parameters": 3441,
+      "annotated_returns": 4288,
+      "unannotated_returns": 1767,
       "explicit_Incomplete_parameters": 340,
-      "explicit_Incomplete_returns": 244,
+      "explicit_Incomplete_returns": 240,
       "explicit_Any_parameters": 2,
       "explicit_Any_returns": 5,
-      "annotated_variables": 29682,
+      "annotated_variables": 29700,
       "explicit_Any_variables": 0,
       "explicit_Incomplete_variables": 389,
-      "classdefs": 767,
+      "classdefs": 768,
       "classdefs_with_Any": 0,
       "classdefs_with_Incomplete": 0
     }
@@ -5415,7 +5415,7 @@
     "completeness_level": "COMPLETE",
     "extra_description": null,
     "number_of_lines": 918,
-    "package_status": "UP_TO_DATE",
+    "package_status": "OUT_OF_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
       "strictness": "ERROR_ON_MISSING_STUB",
@@ -5800,7 +5800,7 @@
     "version": "==2.2.*",
     "completeness_level": "COMPLETE",
     "extra_description": null,
-    "number_of_lines": 3224,
+    "number_of_lines": 3294,
     "package_status": "UP_TO_DATE",
     "upload_status": "UPLOADED",
     "stubtest_settings": {
@@ -5812,9 +5812,9 @@
     },
     "pyright_setting": "ENTIRELY_EXCLUDED",
     "annotation_stats": {
-      "annotated_parameters": 1907,
+      "annotated_parameters": 1954,
       "unannotated_parameters": 112,
-      "annotated_returns": 765,
+      "annotated_returns": 797,
       "unannotated_returns": 0,
       "explicit_Incomplete_parameters": 0,
       "explicit_Incomplete_returns": 0,
