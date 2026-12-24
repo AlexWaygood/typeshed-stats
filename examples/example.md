@@ -6720,7 +6720,7 @@ The latest version of `types-parsimonious` aims to provide accurate annotations 
 
 ### Number of lines
 
-197 (excluding blank lines)
+196 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -7420,13 +7420,13 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
 ### Statistics on the annotations in typeshed's stubs for `psycopg2`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 313
-    - Unannotated parameters: 174
+    - Annotated parameters: 333
+    - Unannotated parameters: 154
     - Explicit `Any` parameters: 14
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 317
-    - Unannotated returns: 72
+    - Annotated returns: 327
+    - Unannotated returns: 62
     - Explicit `Any` returns: 21
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
@@ -9400,15 +9400,15 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-regex` aims to provide accurate annotations for `regex==2026.12.19`.
+The latest version of `types-regex` aims to provide accurate annotations for `regex==2026.12.23`.
 
 ### Number of lines
 
 918 (excluding blank lines)
 
-### Package status: *out of date*
+### Package status: *up to date*
 
-These stubs may be out of date. In typeshed's CI, [stubtest][] tests these stubs against an older version of the runtime package than the latest that's available.
+These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
 
 ### Upload status: *uploaded*
 
@@ -9772,9 +9772,9 @@ The latest version of `types-ruamel.yaml` aims to provide accurate annotations f
 
 2,538 (excluding blank lines)
 
-### Package status: *up to date*
+### Package status: *obsolete*
 
-These stubs should be fairly up to date. In typeshed's CI, [stubtest][] tests these stubs against the latest version of the runtime package that's available.
+The runtime package has added inline type hints; these typeshed stubs are now obsolete.
 
 ### Upload status: *uploaded*
 
@@ -10441,7 +10441,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Number of lines
 
-71,971 (excluding blank lines)
+71,972 (excluding blank lines)
 
 ### Package status: *stdlib*
 
@@ -10466,12 +10466,12 @@ Some files in this stubs package are tested with the stricter pyright settings i
 ### Statistics on the annotations in typeshed's stubs for the stdlib
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 30,869
+    - Annotated parameters: 30,870
     - Unannotated parameters: 560
     - Explicit `Any` parameters: 1,971
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 22
 - Returns:
-    - Annotated returns: 17,372
+    - Annotated returns: 17,373
     - Unannotated returns: 207
     - Explicit `Any` returns: 835
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 22
