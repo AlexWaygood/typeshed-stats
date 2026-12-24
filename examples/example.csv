@@ -144,7 +144,7 @@ python-gnupg,types-python-gnupg,https://github.com/vsajip/python-gnupg,~=0.5.7,C
 python-http-client,types-python-http-client,https://github.com/sendgrid/python-http-client,==3.3.7,COMPLETE,-,76,UP_TO_DATE,UPLOADED,STRICT,15,0,13,0,0,0,0,2,12,0,0,14,0,0,ERROR_ON_MISSING_STUB,linux,1
 python-jenkins,types-python-jenkins,https://opendev.org/jjb/python-jenkins,~=1.8.3,COMPLETE,-,256,UP_TO_DATE,UPLOADED,STRICT,198,0,102,0,0,0,5,0,81,0,1,11,1,0,ERROR_ON_MISSING_STUB,linux,1
 python-jose,types-python-jose,https://github.com/mpdavis/python-jose,==3.5.*,COMPLETE,-,359,UP_TO_DATE,UPLOADED,NOT_STRICT,83,43,65,26,0,0,14,12,119,30,0,26,0,0,ERROR_ON_MISSING_STUB,linux,1
-python-nmap,types-python-nmap,https://bitbucket.org/xael/python-nmap,==0.7.*,COMPLETE,-,126,UP_TO_DATE,UPLOADED,STRICT,44,0,44,0,0,0,0,0,31,0,0,14,1,0,ERROR_ON_MISSING_STUB,linux,1
+python-nmap,types-python-nmap,https://bitbucket.org/xael/python-nmap,==0.7.*,COMPLETE,-,126,OUT_OF_DATE,UPLOADED,STRICT,44,0,44,0,0,0,0,0,31,0,0,14,1,0,ERROR_ON_MISSING_STUB,linux,1
 python-xlib,types-python-xlib,https://github.com/python-xlib/python-xlib,==0.33.*,COMPLETE,-,5439,UP_TO_DATE,UPLOADED,STRICT,1336,0,584,0,0,0,16,9,3521,6,0,426,0,0,ERROR_ON_MISSING_STUB,linux,10
 pytz,types-pytz,https://github.com/stub42/pytz,==2026.6,COMPLETE,-,157,UP_TO_DATE,UPLOADED,STRICT,74,0,53,0,0,0,2,0,30,0,0,17,0,0,ERROR_ON_MISSING_STUB,linux,2
 pywin32,types-pywin32,https://github.com/mhammond/pywin32,==312.*,COMPLETE,-,40171,UP_TO_DATE,UPLOADED,NOT_STRICT,4457,3441,4288,1767,340,240,2,5,29700,0,389,768,0,0,ERROR_ON_MISSING_STUB,win32,34
