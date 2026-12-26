@@ -7212,7 +7212,7 @@ The latest version of `types-protobuf` aims to provide accurate annotations for 
 
 ### Number of lines
 
-6,750 (excluding blank lines)
+6,736 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -9709,7 +9709,7 @@ The latest version of `types-ruamel.yaml` aims to provide accurate annotations f
 
 ### Number of lines
 
-2,538 (excluding blank lines)
+2,537 (excluding blank lines)
 
 ### Package status: *obsolete*
 
@@ -10380,7 +10380,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Number of lines
 
-71,986 (excluding blank lines)
+71,985 (excluding blank lines)
 
 ### Package status: *stdlib*
 
@@ -10567,7 +10567,7 @@ The latest version of `types-tensorflow` aims to provide accurate annotations fo
 
 ### Number of lines
 
-28,889 (excluding blank lines)
+28,779 (excluding blank lines)
 
 ### Package status: *up to date*
 
@@ -10908,7 +10908,7 @@ This package is tested with pyright in typeshed's CI, but all files in this stub
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 5
 - Variables:
     - Annotated variables: 135
-    - Explicit `Any` variables: 0
+    - Explicit `Any` variables: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 44
 - Class definitions:
     - Total class definitions: 39
