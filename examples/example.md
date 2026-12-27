@@ -9339,7 +9339,7 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-regex` aims to provide accurate annotations for `regex==2026.12.25`.
+The latest version of `types-regex` aims to provide accurate annotations for `regex==2026.12.28`.
 
 ### Number of lines
 
@@ -9688,67 +9688,6 @@ All files in this stubs package are tested with the stricter pyright settings in
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
     - Total class definitions: 0
-    - Class definitions with `Any`: 0
-    - Class definitions marked as at least partially `Incomplete`: 0
-
----
-
-## Info on typeshed's stubs for `ruamel.yaml`
-
-### Upstream repo URL
-
-[https://sourceforge.net/p/ruamel-yaml/code/](https://sourceforge.net/p/ruamel-yaml/code/)
-
-### Stub distribution name
-
-`types-ruamel.yaml`
-
-### Version
-
-The latest version of `types-ruamel.yaml` aims to provide accurate annotations for `ruamel.yaml==0.19.*`.
-
-### Number of lines
-
-2,537 (excluding blank lines)
-
-### Package status: *obsolete*
-
-The runtime package has added inline type hints; these typeshed stubs are now obsolete.
-
-### Upload status: *uploaded*
-
-These stubs are currently uploaded to PyPI.
-
-### Stubtest settings in CI: *error on missing stub*
-
-Objects missing from the stub cause stubtest to emit an error in typeshed's CI.
-
-In CI, stubtest is run on `linux` only.
-
-Typeshed currently has 40 unique allowlist entries for `ruamel.yaml` when running stubtest in CI.
-
-### Pyright settings in CI: *not strict*
-
-This package is tested with pyright in typeshed's CI, but all files in this stubs package are excluded from the stricter pyright settings.
-
-### Statistics on the annotations in typeshed's stubs for `ruamel.yaml`
-
-- Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 1,181
-    - Unannotated parameters: 75
-    - Explicit `Any` parameters: 8
-    - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 1
-- Returns:
-    - Annotated returns: 809
-    - Unannotated returns: 5
-    - Explicit `Any` returns: 2
-    - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
-- Variables:
-    - Annotated variables: 400
-    - Explicit `Any` variables: 0
-    - Explicitly `Incomplete` (or partially `Incomplete`) variables: 3
-- Class definitions:
-    - Total class definitions: 171
     - Class definitions with `Any`: 0
     - Class definitions marked as at least partially `Incomplete`: 0
 

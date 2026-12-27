@@ -5376,7 +5376,7 @@
     "package_name": "regex",
     "stub_distribution_name": "types-regex",
     "upstream_url": "https://github.com/mrabarnett/mrab-regex",
-    "version": "==2026.12.25",
+    "version": "==2026.12.28",
     "completeness_level": "COMPLETE",
     "extra_description": null,
     "number_of_lines": 918,
@@ -5578,41 +5578,6 @@
       "explicit_Any_variables": 0,
       "explicit_Incomplete_variables": 0,
       "classdefs": 0,
-      "classdefs_with_Any": 0,
-      "classdefs_with_Incomplete": 0
-    }
-  },
-  {
-    "package_name": "ruamel.yaml",
-    "stub_distribution_name": "types-ruamel.yaml",
-    "upstream_url": "https://sourceforge.net/p/ruamel-yaml/code/",
-    "version": "==0.19.*",
-    "completeness_level": "COMPLETE",
-    "extra_description": null,
-    "number_of_lines": 2537,
-    "package_status": "OBSOLETE",
-    "upload_status": "UPLOADED",
-    "stubtest_settings": {
-      "strictness": "ERROR_ON_MISSING_STUB",
-      "ci_platforms": [
-        "linux"
-      ],
-      "allowlist_length": 40
-    },
-    "pyright_setting": "NOT_STRICT",
-    "annotation_stats": {
-      "annotated_parameters": 1181,
-      "unannotated_parameters": 75,
-      "annotated_returns": 809,
-      "unannotated_returns": 5,
-      "explicit_Incomplete_parameters": 1,
-      "explicit_Incomplete_returns": 0,
-      "explicit_Any_parameters": 8,
-      "explicit_Any_returns": 2,
-      "annotated_variables": 400,
-      "explicit_Any_variables": 0,
-      "explicit_Incomplete_variables": 3,
-      "classdefs": 171,
       "classdefs_with_Any": 0,
       "classdefs_with_Incomplete": 0
     }
