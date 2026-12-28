@@ -3060,7 +3060,7 @@ The latest version of `types-docutils` aims to provide accurate annotations for 
 
 ### Number of lines
 
-5,691 (excluding blank lines)
+5,690 (excluding blank lines)
 
 ### Package status: *up to date*
 
