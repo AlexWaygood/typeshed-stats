@@ -3544,11 +3544,11 @@ All files in this stubs package are tested with the stricter pyright settings in
 
 ### Version
 
-The latest version of `types-flake8-bugbear` aims to provide accurate annotations for `flake8-bugbear==26.12.18`.
+The latest version of `types-flake8-bugbear` aims to provide accurate annotations for `flake8-bugbear==26.12.29`.
 
 ### Number of lines
 
-290 (excluding blank lines)
+316 (excluding blank lines)
 
 ### Package status: *out of date*
 
@@ -3573,17 +3573,17 @@ All files in this stubs package are tested with the stricter pyright settings in
 ### Statistics on the annotations in typeshed's stubs for `flake8-bugbear`
 
 - Parameters (excluding `self`, `cls`, `metacls` and `mcls`):
-    - Annotated parameters: 174
+    - Annotated parameters: 177
     - Unannotated parameters: 0
     - Explicit `Any` parameters: 1
     - Explicitly `Incomplete` (or partially `Incomplete`) parameters: 0
 - Returns:
-    - Annotated returns: 155
+    - Annotated returns: 157
     - Unannotated returns: 0
     - Explicit `Any` returns: 2
     - Explicitly `Incomplete` (or partially `Incomplete`) returns: 0
 - Variables:
-    - Annotated variables: 70
+    - Annotated variables: 87
     - Explicit `Any` variables: 0
     - Explicitly `Incomplete` (or partially `Incomplete`) variables: 0
 - Class definitions:
