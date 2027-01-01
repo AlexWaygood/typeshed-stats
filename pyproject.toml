@@ -56,7 +56,7 @@ dev = [
     "mkdocstrings-python==2.0.12",
     # Provides the pymdownx.snippets and pymdownx.details extensions listed in
     # mkdocs.yml's markdown_extensions.
-    "pymdown-extensions==14.0.1",
+    "pymdown-extensions==12.2",
     "beautifulsoup4>=4,<5",
     "covdefaults==2.3.0",
     "coverage==7.18.0",
