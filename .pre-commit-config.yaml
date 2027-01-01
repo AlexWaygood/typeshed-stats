@@ -5,19 +5,19 @@ repos:
       - id: codespell
         priority: 0
         language: python # means renovate will update the `additional_dependencies` for the hook
-        additional_dependencies: ["tomli==2.4.1"]
+        additional_dependencies: ["tomli==2.5.0"]
   - repo: https://github.com/alan-turing-institute/CleverCSV-pre-commit
-    rev: be5b6329e32e3ac22a4b90b1315df9d831e0c3dc # frozen: v0.8.5
+    rev: a14b2f14d670fc37e516afad58ae384e0a5e7ec8 # frozen: v0.9.0
     hooks:
       - id: clevercsv-standardize
         priority: 0
   - repo: https://github.com/abravalheri/validate-pyproject
-    rev: 17e12779811926f000bdfa1795f9e3735dd71ac3 # frozen: 0.26
+    rev: 82d21874c3242e4dc27bb47641c996902ef64eef # frozen: v0.27
     hooks:
       - id: validate-pyproject
         priority: 0
   - repo: https://github.com/woodruffw/zizmor-pre-commit
-    rev: fa412071e4f5d44d44f9e365f4676f9df92456a2 # frozen: v1.30.1
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8 # frozen: v1.33.1
     hooks:
       - id: zizmor
         priority: 0
@@ -30,7 +30,7 @@ repos:
         priority: 0
         language: python # means renovate will update the `additional_dependencies` for the hook
         additional_dependencies:
-          - "json5==0.15.0"
+          - "json5==0.17.3"
   # `actionlint` hook, for verifying correct syntax in GitHub Actions workflows.
   - repo: https://github.com/rhysd/actionlint
     rev: 914e7df21a07ef503a81201c76d2b11c789d3fca # frozen: v1.7.12
@@ -42,7 +42,7 @@ repos:
           # actionlint has a shellcheck integration which extracts shell scripts in `run:` steps from GitHub Actions
           # and checks these with shellcheck. This is arguably its most useful feature,
           # but the integration only works if shellcheck is installed
-          - "github.com/wasilibs/go-shellcheck/cmd/shellcheck@v0.11.1"
+          - "github.com/wasilibs/go-shellcheck/cmd/shellcheck@v0.12.0"
   - repo: meta
     hooks:
       - id: check-hooks-apply
@@ -68,7 +68,7 @@ repos:
       - id: end-of-file-fixer
         priority: 2
   - repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: 5b5dddc4fb0f83c3ea1fc5616fa63e115dce83e0 # frozen: v0.49.1
+    rev: bf6d1792b8bc7f6cc93f10cc27735a4cb0c38e47 # frozen: v0.50.1
     hooks:
       - id: markdownlint
         priority: 0
@@ -77,7 +77,7 @@ repos:
         priority: 3
         args: ["--ignore", "stats_website/.snippets"]
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: ef4a397f916211b4a39ccf9d3d9cbb6562157251 # frozen: v3.9.9
+    rev: 95bfc3e4fe1aaeb838617a6f0c949684b2b84e91 # frozen: v3.10.3
     hooks:
       - id: prettier
         priority: 3
